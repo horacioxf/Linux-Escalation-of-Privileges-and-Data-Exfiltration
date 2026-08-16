@@ -1,4 +1,4 @@
-# Linux-Escalation-of-Privileges-and-Data-Exfiltration
+# Linux Escalation of Privileges and Data Exfiltration
 
 ## Platforms and Languages Levered
 
